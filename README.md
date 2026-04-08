@@ -107,4 +107,5 @@ medicon-icu-allocation/
 ---
 
 ## Project By
+Varshita Pandith
 TEAM MEDICON
